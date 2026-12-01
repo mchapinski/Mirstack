@@ -1,0 +1,46 @@
+Mirstack
+Copyright (c) 2026 Mirosław Chąpiński (mwci@zimin.pl). All rights reserved. / Wszelkie prawa zastrzeżone.
+
+=== ENGLISH ===
+
+TERMS OF USE (FREEWARE)
+
+1. Permission. You may use Mirstack free of charge for personal, non-commercial purposes (including
+   hobby astrophotography and publishing your own images processed with it).
+2. Redistribution. You may pass on the complete, unmodified installation package free of charge, provided
+   this notice stays with it. You may not sell it or charge for it, and you may not publish a modified
+   version.
+3. Restrictions. Without the author's written permission you may not: modify the program or create derived
+   works; reverse engineer it, except where the law explicitly allows; remove copyright notices; use it
+   commercially (including offering paid services built on it).
+4. No warranty. The program is provided "as is", without warranty of any kind. The author is not liable for
+   any damage or data loss resulting from its use. Keep backups of your SER files; the program offers an
+   option to delete original SER files after archiving - use it at your own risk.
+5. Third-party components. The program uses libraries (see below) that are installed separately and remain
+   under their own licences. This licence does not apply to them.
+6. Future versions. The author may release future versions under different terms (including open-source or
+   commercial terms). Versions already released remain under the terms they were released with.
+
+Third-party components (installed separately, not part of this licence):
+   Python (PSF License), NumPy (BSD), SciPy (BSD), OpenCV (Apache 2.0), Pillow (HPND), tifffile (BSD),
+   pywebview (BSD).
+
+=== POLSKI ===
+
+WARUNKI UŻYTKOWANIA (FREEWARE)
+
+1. Zezwolenie. Z programu Mirstack można korzystać bezpłatnie do celów prywatnych, niekomercyjnych (w tym
+   hobbystycznej astrofotografii i publikowania własnych obrazów przetworzonych w programie).
+2. Rozpowszechnianie. Można przekazywać dalej kompletny, niezmieniony pakiet instalacyjny bezpłatnie, pod
+   warunkiem zachowania niniejszej informacji. Nie wolno go sprzedawać ani pobierać za niego opłat, ani
+   publikować zmodyfikowanej wersji.
+3. Ograniczenia. Bez pisemnej zgody autora nie wolno: modyfikować programu ani tworzyć utworów zależnych;
+   dekompilować go ani poddawać inżynierii wstecznej, poza przypadkami wyraźnie dozwolonymi przez prawo;
+   usuwać informacji o prawach autorskich; używać go komercyjnie (w tym oferować płatnych usług opartych na nim).
+4. Brak gwarancji. Program jest dostarczany „tak jak jest”, bez gwarancji jakiegokolwiek rodzaju. Autor nie
+   odpowiada za szkody ani utratę danych wynikłe z użytkowania. Należy robić kopie plików SER; program ma opcję
+   usuwania oryginalnych plików SER po zarchiwizowaniu - używasz jej na własne ryzyko.
+5. Składniki zewnętrzne. Program korzysta z bibliotek (wykaz powyżej), instalowanych osobno i podlegających
+   własnym licencjom. Niniejsza licencja ich nie obejmuje.
+6. Przyszłe wersje. Autor może wydawać kolejne wersje na innych warunkach (w tym otwartych lub komercyjnych).
+   Wersje już wydane pozostają na warunkach, na jakich je wydano.
